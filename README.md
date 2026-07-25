@@ -66,7 +66,7 @@ I'm currently exploring modern C++ (C++20/23), cloud infrastructure on AWS, and 
 ---
 
 ### ✨ Fun Zone  
-☕ Coffee + C++ = happiness  
+☕ Chai + C++ = happiness  
 🐧 Proud Linux & Windows user  
 
 ---
