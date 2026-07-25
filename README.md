@@ -32,11 +32,29 @@
 ---
 
 ### 👨‍💻 About Me  
-Hey there! I'm Ashish — a systems engineer who loves crafting **high-performance C++ systems** on Linux and Win32 Platform.  
-I’m passionate about building **large-scale backend architectures**, optimizing performance, and diving deep into **real-time systems and infrastructure**.  
+I'm a software engineer focused on building high-performance systems in C++ for Linux and Windows.
 
-I enjoy working on **low-latency design, distributed systems**, and exploring the **intersection of C++ and modern cloud platforms like AWS**.  
-Always eager to learn, collaborate, and share — whether it’s solving tough bugs or mentoring beginners 👨‍🏫  
+My interests include systems programming, low-latency applications, distributed systems, networking, and backend infrastructure. I enjoy understanding how things work under the hood and writing software that is reliable, efficient, and maintainable.
+
+I'm currently exploring modern C++ (C++20/23), cloud infrastructure on AWS, and performance optimization techniques.
+
+## Interests
+
+* Modern C++ (C++17/20/23)
+* Systems Programming
+* Backend Engineering
+* Distributed Systems
+* Networking
+* Performance Optimization
+* Linux & Windows Internals
+* AWS
+
+## Connect
+
+* LinkedIn
+
+I'm always interested in discussing systems design, performance engineering, and well-designed software.
+
 
 ---
 
