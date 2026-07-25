@@ -48,14 +48,6 @@ I'm currently exploring modern C++ (C++20/23), cloud infrastructure on AWS, and 
 * Performance Optimization
 * Linux & Windows Internals
 * AWS
-
-## Connect
-
-* LinkedIn
-
-I'm always interested in discussing systems design, performance engineering, and well-designed software.
-
-
 ---
 
 ### 🌐 Connect With Me  
@@ -68,7 +60,6 @@ I'm always interested in discussing systems design, performance engineering, and
 ---
 
 ### 🚀 Let's Connect  
-💼 Open to job offers  
 🤝 I mentor beginners in C++ and system design  
 ⚙️ Always up for discussing code, architecture, or performance tuning  
 
